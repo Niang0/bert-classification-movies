@@ -1,0 +1,24 @@
+# Données lourdes (ne pas pousser sur GitHub)
+data/*.csv
+data/*.tsv
+
+# Checkpoints modèles
+checkpoints/*.pt
+checkpoints/*.bin
+
+# Environnement virtuel
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wandb
+wandb/
