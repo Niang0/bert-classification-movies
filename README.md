@@ -152,13 +152,16 @@ Ouvre une interface web sur `http://localhost:7860`
 
 ## 📈 Résultats
 
-*(Remplir après entraînement)*
+L'entraînement a été mené sur 4 epochs. Les résultats détaillés du meilleur checkpoint (Epoch 2, sur la base du `val_loss`) et de l'état final (Epoch 4) sont présentés ci-dessous :
 
-| Métrique | Valeur |
-|----------|--------|
-| Best val_loss | — |
-| val_accuracy | — |
-| val_F1-macro | — |
+| Métrique | Meilleur checkpoint (Epoch 2) | État final (Epoch 4) |
+|----------|-------------------------------|----------------------|
+| **Loss d'entraînement** | 0.4493 | 0.1890 |
+| **Loss de validation** | **0.5824** | 0.7378 |
+| **Précision (val_accuracy)** | 82.85 % | 84.10 % |
+| **F1-score macro (val_f1_macro)** | 71.89 % | 71.84 % |
+
+*Le modèle commence à sur-apprendre (overfitting) légèrement après la deuxième époque, comme le montre la remontée de la `val_loss`. Le meilleur modèle sauvegardé correspond donc à l'époque 2.*
 
 ### Courbes d'apprentissage
 
@@ -167,6 +170,12 @@ Ouvre une interface web sur `http://localhost:7860`
 ### Matrice de confusion
 
 ![Confusion Matrix](figures/confusion_matrix.png)
+
+### Capture d'écran de la démo Gradio
+
+Voici une capture d'écran de la démonstration interactive de Gradio en cours d'utilisation, affichant la classification pour un synopsis de test :
+
+![Démo Gradio](figures/demo_screenshot.png)
 
 ---
 

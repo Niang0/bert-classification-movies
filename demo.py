@@ -59,7 +59,7 @@ theme = gr.themes.Soft(
 with gr.Blocks(theme=theme, title="BERT Movie Plot Origin Classifier") as demo:
     gr.Markdown(
         """
-        # 🎬 Classification d'Origine de Films avec BERT
+        # Classification d'Origine de Films avec BERT
         
         Cette application utilise un modèle **BERT (bert-base-uncased)** fine-tuné en PyTorch.
         Saisissez le synopsis (*Plot*) d'un film en anglais pour prédire son origine culturelle ou son ethnie.
