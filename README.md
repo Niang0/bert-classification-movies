@@ -9,8 +9,8 @@
 
 | Membre | Rôle principal |
 |--------|---------------|
-| Membre 1 | Préparation des données, DataLoader, entraînement |
-| Membre 2 | Modèle, métriques, interface Gradio |
+| Abdou Salam NIANG | Préparation des données, DataLoader, entraînement |
+| Mouhamed DIOUF | Modèle, métriques, interface Gradio |
 
 ---
 
